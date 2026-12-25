@@ -696,6 +696,16 @@ var NOTES = [
     geht_nach:[]
   },
   {
+    id:'11', kurztitel:'LIFE',
+    titel:'LIFE LONG LEARNING',
+    datum:'2025-09-18', datum_publish:'2026-12-25',
+    abstract:'I\'m looking into how teenagers can take charge of their own learning. At first, I only thought about the teenagers.',
+    status:'LIVE', url:'../../notes/life-long-learning/en/index.html',
+    langs:{de:'../../notes/life-long-learning/index.html',en:'../../notes/life-long-learning/en/index.html',es:'../../notes/life-long-learning/es/index.html',fr:'../../notes/life-long-learning/fr/index.html'},
+    hero:'../../heroes/hero_11.png', heroAnchor:'bl', heroVeil:'off',
+    geht_nach:[{ref:'08',typ:'Zweig'},{ref:'DB',typ:'Zweig'}]
+  },
+  {
     id:'12', kurztitel:'UBUNTUGOGY',
     titel:'UBUNTUGOGY',
     datum:'2025-11-01', datum_publish:'2026-08-08',
@@ -718,6 +728,7 @@ var NOTES = [
 ];
 
 var DEFAULTS = {
+  '11':{x:0.511, y:0.137},
   '01':{x:0.03666666616996128, y:0.29054785741518624},
   '02':{x:0.17187498437170062, y:0.4573485554282278},
   '03':{x:0.2767328354380645, y:0.7500598481465741},
@@ -741,6 +752,8 @@ var DEFAULTS = {
 /* HUM-fixierte Kurven-Griffe, Draft-Mode-Export 260811 (Ueberlappungs-Korrektur
    nach Baumhaus-Arc-Ergaenzung, ersetzt den 260706-Export vollstaendig). */
 var DEFAULT_CPS = {
+  '11-08':{x:0.439, y:0.307},
+  '11-DB':{x:0.704, y:0.203},
   '01-02':{x:0.2398501537771283, y:0.3092810863374343},
   '02-04':{x:0.026829281810951032, y:0.4709163672319711},
   '02-03':{x:0.21056318750080152, y:0.9438649029520618},
